@@ -3,6 +3,7 @@ Welcome to the ualbertabot wiki!
 ## Differences from UAlberta bot
 Differences from UAlberta bot is that no explicit rules would be hardcoded for Squad management.
 Instead of plain decision in the code, I want to split logic to very simple functions which could be rearranged based on priority.
+
 Example: Medics strategy
 - Step 1. Find units to heal
 - Step 2. Create plan for healing
