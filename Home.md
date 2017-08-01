@@ -32,3 +32,6 @@ Such approach could enable small adjustments to strategy based on learned during
 
 ## Reducing APM
 Using such micro-task does not require to be evaluated each frame. Each micro-task could be evaluated with some periodic, thus limiting APM hopefully does not leading to significant problems.
+
+## Global state
+To make micro-task work, they have to share results with other micro-tasks. Right now I think there should be some global state which represent bot world representation which could be modified by the micro-tasks. Possible that existing managers could be such global state holders of logically grouped data.
