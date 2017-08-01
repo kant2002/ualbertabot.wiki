@@ -1,2 +1,2 @@
 Strategies
-- Rush strategy
+- [Rush strategy](Rush-strategy)
