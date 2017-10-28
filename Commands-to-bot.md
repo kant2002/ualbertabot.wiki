@@ -13,5 +13,6 @@ Bot supports following commands
 | draw reserved tiles | DrawReservedBuildingTiles | This commands toggle drawing information about reserved tiles. |
 | draw resources | DrawResourceInfo | This commands toggle drawing information about resources. |
 | draw worker | DrawWorkerInfo | This commands toggle drawing information about workers. |
+| draw base tiles | DrawBaseTiles | This commands toggle drawing information tiles around bases. |
 
 
