@@ -2,6 +2,14 @@ Bot supports following commands
 
 ## Debug
 
-- **draw health** This commands toggle drawing of the health over the units. Correspond to overriding configuration value "DrawUnitHealthBars"
-- **draw enemy** This commands toggle drawing information about enemy units. Correspond to overriding configuration value "DrawEnemyUnitInfo"
+| Command | Configuration | Description |
+| --- | -- | --- |
+| draw health | DrawUnitHealthBars |  This commands toggle drawing of the health over the units |
+| draw enemy | DrawEnemyUnitInfo | This commands toggle drawing information about enemy units. |
+| draw boss search | DrawBuildOrderSearchInfo | This command toggles displaying of the BOSS search. |
+| draw production | DrawProductionInfo | This toggles drawing of the production information. |
+| draw building | DrawBuildingInfo | This commands toggle drawing information about buildings. |
+| draw boss state | DrawBOSSStateInfo | This commands toggle drawing BOSS state. |
+| draw reserved tiles | DrawReservedBuildingTiles | This commands toggle drawing information about reserved tiles. |
+
 
