@@ -11,5 +11,7 @@ Bot supports following commands
 | draw building | DrawBuildingInfo | This commands toggle drawing information about buildings. |
 | draw boss state | DrawBOSSStateInfo | This commands toggle drawing BOSS state. |
 | draw reserved tiles | DrawReservedBuildingTiles | This commands toggle drawing information about reserved tiles. |
+| draw resources | DrawResourceInfo | This commands toggle drawing information about resources. |
+| draw worker | DrawWorkerInfo | This commands toggle drawing information about workers. |
 
 
