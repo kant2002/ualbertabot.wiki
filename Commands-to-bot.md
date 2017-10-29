@@ -18,6 +18,7 @@ Bot supports following commands
 ## Strategy
 
 | Command | Description |
-| --- | -- | --- |
-| set strategy XXX | This commands sets strategy XXX |
+| --- | --- |
+| set strategy XXX | Sets current strategy under which bot is running to XXX. This allow override bot behavoiur in late game |
+
 
