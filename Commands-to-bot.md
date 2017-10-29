@@ -15,4 +15,9 @@ Bot supports following commands
 | draw worker | DrawWorkerInfo | This commands toggle drawing information about workers. |
 | draw base tiles | DrawBaseTiles | This commands toggle drawing information tiles around bases. |
 
+## Strategy
+
+| Command | Description |
+| --- | -- | --- |
+| set strategy XXX | This commands sets strategy XXX |
 
