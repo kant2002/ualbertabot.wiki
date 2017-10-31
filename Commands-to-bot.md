@@ -21,4 +21,9 @@ Bot supports following commands
 | --- | --- |
 | set strategy XXX | Sets current strategy under which bot is running to XXX. This allow override bot behavoiur in late game |
 
+## Micro
+| Command | Configuration | Description |
+| --- | -- | --- |
+| set retreat threshold 0.0 | RetreatThreshold | Threshold for combat simulation score so the units start retreating |
+| set squad update period 10 | SquadUpdateFramePeriod | Set squad orders update period in frames. By default 10. |
 
