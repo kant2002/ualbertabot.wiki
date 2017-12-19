@@ -28,3 +28,11 @@ Bot supports following commands
 | set squad update period 10 | SquadUpdateFramePeriod | Set squad orders update period in frames. By default 10. |
 | set squad move threshold 100 | MoveTargetThreshold | Specify what distance required for unit to start moving in the initial order direction, if there no other commands currently available. By default 100. |
 
+## Combat Management
+
+| Command | Configuration | Description |
+| --- | -- | --- |
+| toggle combat manager trace | TraceCombatManagerLogic | Toggle tracing of the Melee and Ranged managers to the combatmanager.txt file |
+
+
+
