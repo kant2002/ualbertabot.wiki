@@ -27,7 +27,7 @@ Bot supports following commands
 | set retreat threshold 0.0 | RetreatThreshold | Threshold for combat simulation score so the units start retreating |
 | set squad update period 10 | SquadUpdateFramePeriod | Set squad orders update period in frames. By default 10. |
 | set squad move threshold 100 | MoveTargetThreshold | Specify what distance required for unit to start moving in the initial order direction, if there no other commands currently available. By default 100. |
-| set combat estimation <startategy> | CombatEstimationStrategy | Specify combat estimation strategy for the but. By default "sparcraft". possible could be "fap" |
+| set combat estimation `<strategy>` | CombatEstimationStrategy | Specify combat estimation strategy for the but. By default "sparcraft". possible could be "fap" |
 
 ## Combat Management
 
