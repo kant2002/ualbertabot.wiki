@@ -60,6 +60,8 @@ I create to separate versions of my bot from master, and switch using configurat
 | KaonBot | 4 | 2 | 122.71454516 | 203.89961534
 | Niels Justesen | 2 | 0 | 302.65167796 | 147.64803192
 
+Data was collected from observations from here [#15](https://github.com/kant2002/ualbertabot/issues/15)
+
 Game duration here is measured in seconds, and likely correlated with how much frames game takes. Even if FAP claimed to be faster, then that should not affect overall performance of bot in significant way. If that not true, let me know.
 
 ## Bots with no changes in win games
