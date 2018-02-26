@@ -1,6 +1,8 @@
 # Testing setup
 
-I create to separate versions of my bot from master, and switch using configuration what combat estimation method bot should use. Each variant play 5 games against opponent, which was not pre-trained on my bot. All games should be on the same map (Benzene). Mistake in testing setup was to not control race of AKBot and play only 5 games. If I control race, then only uncontrolled variable was randomness of strategy selection for the bot, and starting location on the map.
+I create to separate versions of my bot from master, and switch using configuration what combat estimation method bot should use. Each variant play 5 games against opponent, which was not pre-trained on my bot. All games should be on the same map (Benzene). 
+
+Mistake in testing setup was to not control race of AKBot, play only 5 games, different count of frames for prediction 96 in FAP and 200 in Sparcraft. If I control race, then only uncontrolled variable was randomness of strategy selection for the bot, and starting location on the map.
 
 ## List of bots to test agains
 
