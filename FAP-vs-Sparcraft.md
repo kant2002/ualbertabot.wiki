@@ -1,6 +1,6 @@
 # Testing setup
 
-I create to separate versions of my bot from master, and switch using configuration what combat estimation method bot should use. Each variant play 5 games against opponent, which was not pre-trained on my bot. All games should be on the same map (Benzene).
+I create to separate versions of my bot from master, and switch using configuration what combat estimation method bot should use. Each variant play 5 games against opponent, which was not pre-trained on my bot. All games should be on the same map (Benzene). Mistake in testing setup was to not control race of AKBot and play only 5 games. If I control race, then only uncontrolled variable was randomness of strategy selection for the bot, and starting location on the map.
 
 ## List of bots to test agains
 
@@ -60,6 +60,8 @@ I create to separate versions of my bot from master, and switch using configurat
 | KaonBot | 4 | 2 | 122.71454516 | 203.89961534
 | Niels Justesen | 2 | 0 | 302.65167796 | 147.64803192
 
+Game duration here is measured in seconds, and likely correlated with how much frames game takes. Even if FAP claimed to be faster, then that should not affect overall performance of bot in significant way. If that not true, let me know.
+
 ## Bots with no changes in win games
 
 
@@ -75,6 +77,8 @@ I create to separate versions of my bot from master, and switch using configurat
 | AyyyLmao | 5 | 5 | 59.54460676 | 51.03880342
 | Jakub Trancik | 5 | 5 | 96.88855866 | 89.52073752
 
+Not much difference in term of performance. Time of play looks more or like the same, except PurpleWave, Goliat, UC3ManoloBot. Looks like more this is due to some bugs in other areas of bot, which lead to such difference.
+
 ## Bots which which lose more to FAP
 | Opponent | Spracraft wins | FAP wins | Sparcraft Avg. Duration | FAP Avg. Duration |
 | -------- | -------------- | -------- | ----------------------- | ----------------- |
@@ -84,6 +88,8 @@ I create to separate versions of my bot from master, and switch using configurat
 | Travis Shelton | 2 | 3 | 432.81292446 | 242.6451915
 | Lukas Moravec | 1 | 3 | 317.4172353 | 135.09243654
 | MadMixT | 2 | 5 | 211.58164192 | 92.62122228
+
+Not much interesting increase, I want more bots jump to 5 win games.
 
 ## Bots which lose more to SparCraft
 | Opponent | Spracraft wins | FAP wins | Sparcraft Avg. Duration | FAP Avg. Duration |
@@ -98,3 +104,4 @@ I create to separate versions of my bot from master, and switch using configurat
 | KaonBot | 4 | 2 | 122.71454516 | 203.89961534
 | Niels Justesen | 2 | 0 | 302.65167796 | 147.64803192
 
+Looks like drop in performance here is worse then increase in other areas where FAP works better.
