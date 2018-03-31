@@ -12,6 +12,16 @@ Each time frame to maintain model we will perform following simple rules
 2. Each visible tile reset counter to 0
 
 Goal for curiosity is to minimize total sum of unknowness values by moving units around.
+Agent will operate using allocated set of units to explore map.
+
+Now try to add finding base behavior to such approach. Let's assume that bases could be located in the limited set of positions on the map. The agent want
+1. Find base on the map
+2. Don't stick with single base too much.
+Let's assume that base is a set of building which is in the sight of agent. 
+
+Bases could:
+1. Appear in sight
+2. Disappear from sight
 
 
 **Fear**
